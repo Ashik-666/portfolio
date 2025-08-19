@@ -1,0 +1,208 @@
+.contact-page {
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #202336; /* Dark blue background matching skills page */
+  padding: 50px 20px;
+  position: relative; /* This is important - add if missing */
+  overflow: hidden;  /* This is important - add if missing */
+}
+
+.contact-page::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(84, 58, 183, 0.1), transparent 80%);
+  top: -100px;
+  left: -100px;
+  border-radius: 50%;
+}
+
+.contact-page::after {
+  content: '';
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(244, 162, 97, 0.1), transparent 80%);
+  bottom: -50px;
+  right: -50px;
+  border-radius: 50%;
+}
+  
+  .contact-container {
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  .contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .contact-heading h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    background: linear-gradient(to right, #ffffff, #a0a0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .heading-underline {
+    height: 4px;
+    width: 80px;
+    background: linear-gradient(to right, #00e0ff, #a0a0ff); /* Light blue accent */
+    margin: 0 auto;
+  }
+  
+  .contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+  }
+  
+  .contact-info {
+    flex: 1;
+    min-width: 300px;
+    color: #ffffff;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .contact-info h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+  
+  .contact-info p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .contact-method {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .contact-method i {
+    font-size: 1.2rem;
+    margin-right: 15px;
+    width: 24px;
+    color: #00e0ff; /* Light blue accent color */
+  }
+  
+  .social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    transition: all 0.3s ease;
+    overflow: hidden; /* Add this to prevent overflow */
+    position: relative; /* For better positioning of the icon */
+  }
+  
+  .icons {
+    width: 40px; /* Reduce from 70px to fit in the 40px circle */
+    height: 40px; /* Maintain aspect ratio */
+    object-fit: contain; /* Ensure the image fits well */
+  }
+  
+  /* Hide the default FontAwesome icon since we're using images */
+  .social-icon i::before {
+    display: none;
+  }
+  
+  .social-icon:hover {
+    background-color: #00e0ff; /* Light blue accent color */
+    transform: translateY(-3px);
+  }
+  
+  .contact-form {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group input,
+  .form-group textarea {
+    width: 500px;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .form-group input:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: #00e0ff; /* Light blue accent color */
+    box-shadow: 0 0 0 2px rgba(0, 224, 255, 0.2);
+  }
+  
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  .submit-btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(to right, #00e0ff, #a0a0ff);
+    color: #1a1e3a; /* Dark background color */
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Make form responsive */
+  @media (max-width: 768px) {
+    .contact-content {
+      flex-direction: column;
+    }
+    
+    .contact-heading h1 {
+      font-size: 2.5rem;
+    }
+    
+    .form-group input,
+    .form-group textarea {
+      width: 100%; /* Make inputs full width on mobile */
+    }
+  }

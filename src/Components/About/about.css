@@ -1,0 +1,217 @@
+.about-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 0;
+    background-color: #202336;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .about-page::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(84, 58, 183, 0.1), transparent 70%);
+    top: -100px;
+    left: -100px;
+    border-radius: 50%;
+  }
+  
+  .about-page::after {
+    content: '';
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(244, 162, 97, 0.1), transparent 70%);
+    bottom: -50px;
+    right: -50px;
+    border-radius: 50%;
+  }
+  
+  .about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .about-heading {
+    text-align: center;
+    margin-bottom: 60px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+  }
+  
+  .about-heading.animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .about-heading h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    background: linear-gradient(to right, #ffffff, #a0a0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .heading-underline {
+    height: 4px;
+    width: 80px;
+    background: linear-gradient(to right, #F4A261, #543ab7);
+    margin: 0 auto;
+    border-radius: 2px;
+  }
+  
+  .about-content-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  .about-left {
+    flex: 1;
+    min-width: 300px;
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: all 0.8s ease;
+    transition-delay: 0.2s;
+  }
+  
+  .about-left.animate {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  .about-right {
+    flex: 2;
+    min-width: 300px;
+    color: white;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 0.8s ease;
+    transition-delay: 0.4s;
+  }
+  
+  .about-right.animate {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  .about-right p {
+    margin-bottom: 20px;
+  }
+  
+  .about-highlight-box {
+    background-color: rgba(30, 30, 40, 0.7);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 3px solid #F4A261;
+    transition: transform 0.3s ease;
+  }
+  
+  .about-highlight-box:hover {
+    transform: translateY(-5px);
+  }
+  
+  .highlight-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(244, 162, 97, 0.2);
+    color: #F4A261;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-right: 15px;
+  }
+  
+  .highlight-content {
+    color: white;
+  }
+  
+  .highlight-content h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  
+  .highlight-content p {
+    margin: 0;
+    color: #e0e0e0;
+    font-size: 0.95rem;
+  }
+  
+  .greeting {
+    color: #F4A261;
+    font-size: 1.8rem;
+    font-weight: 700;
+    
+  }
+  
+  .name {
+    color: #F4A261;
+    font-weight: 600;
+  }
+  
+  .highlight {
+    color: #F4A261;
+    font-weight: 600;
+  }
+  
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+  }
+  
+  .skill-tag {
+    background-color: rgba(244, 162, 97, 0.15);
+    color: #F4A261;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid rgba(244, 162, 97, 0.3);
+    transition: all 0.3s ease;
+  }
+  
+  .skill-tag:hover {
+    background-color: rgba(244, 162, 97, 0.3);
+    transform: translateY(-3px);
+  }
+  
+  @media (max-width: 768px) {
+    .about-content-container {
+      flex-direction: column;
+    }
+    
+    .about-left, .about-right {
+      width: 100%;
+    }
+    
+    .about-heading h1 {
+      font-size: 2rem;
+    }
+    
+    .about-right {
+      font-size: 1rem;
+    }
+  }
